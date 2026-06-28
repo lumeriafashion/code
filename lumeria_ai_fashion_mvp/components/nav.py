@@ -54,6 +54,7 @@ def mobile_drawer() -> rx.Component:
                 mobile_nav_link("Home", "/"),
                 mobile_nav_link("Discover", "/discover"),
                 mobile_nav_link("AI Match", "/ai-match"),
+                mobile_nav_link("AI Stylist", "/ai-stylist"),
                 mobile_nav_link("Cart", "/cart"),
                 mobile_nav_link("Atelier", "/admin"),
                 class_name="flex flex-col",
@@ -88,6 +89,7 @@ def navbar() -> rx.Component:
                 rx.el.div(
                     nav_link("Discover", "/discover"),
                     nav_link("AI Match", "/ai-match"),
+                    nav_link("AI Stylist", "/ai-stylist"),
                     nav_link("Atelier", "/admin"),
                     class_name="hidden md:flex items-center gap-10 flex-1",
                 ),

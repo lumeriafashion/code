@@ -4,6 +4,7 @@ from lumeria_ai_fashion_mvp.components.footer import footer
 from lumeria_ai_fashion_mvp.components.home import home_page
 from lumeria_ai_fashion_mvp.components.discover import discover_page
 from lumeria_ai_fashion_mvp.components.ai_match import ai_match_page
+from lumeria_ai_fashion_mvp.components.ai_stylist import ai_stylist_page
 from lumeria_ai_fashion_mvp.components.product_detail import product_detail_page
 from lumeria_ai_fashion_mvp.components.cart import cart_page
 from lumeria_ai_fashion_mvp.components.checkout import checkout_page
@@ -49,6 +50,10 @@ def admin() -> rx.Component:
     return layout(admin_page())
 
 
+def ai_stylist() -> rx.Component:
+    return layout(ai_stylist_page())
+
+
 app = rx.App(
     theme=rx.theme(appearance="light"),
     stylesheets=["/lumeria.css"],
@@ -79,3 +84,4 @@ app.add_page(ai_match, route="/ai-match")
 app.add_page(cart, route="/cart")
 app.add_page(checkout, route="/checkout", on_load=CheckoutState.reset_checkout)
 app.add_page(admin, route="/admin")
+app.add_page(ai_stylist, route="/ai-stylist")
